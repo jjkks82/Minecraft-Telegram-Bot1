@@ -1,0 +1,30 @@
+{
+  "name": "minecraft-telegram-bot",
+  "version": "4.0.0",
+  "description": "Telegram bot to control Minecraft bot 24/7",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "minecraft",
+    "telegram",
+    "bot",
+    "mineflayer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "mineflayer": "^4.20.1",
+    "node-telegram-bot-api": "^0.66.0",
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
